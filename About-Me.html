@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About Me | Zulqurnain Janjua</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Full-stack developer and children's book illustrator in Karachi. Laravel, React Native, SaaS platforms, and character-consistent illustration for 15+ authors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;--bg:#f8f7fc;--card:#fff;--tx:#0f172a;--mut:#475569;--ac:#6d28d9;--ac2:#ffb703;--ln:#e2def5;--bl:#f3e8ff;--sf:"Playfair Display",Georgia,serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0f19;--card:#151b2b;--tx:#f8fafc;--mut:#94a3b8;--ln:#26304a;--bl:#2e1065;--ac:#a78bfa}}
+:root[data-theme="dark"]{--bg:#0b0f19;--card:#151b2b;--tx:#f8fafc;--mut:#94a3b8;--ln:#26304a;--bl:#2e1065;--ac:#a78bfa}
+html{scroll-padding-top:110px;scroll-behavior:smooth}
+html.lock{overflow:hidden}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--sf);font-weight:700;line-height:1.15}
+
+/* ===== HEADER ===== */
+.hdr{position:sticky;top:0;z-index:60}
+.tb{background:#160d3a;color:#e9e4ff;border-bottom:2px solid #ffb703;font-size:.85rem;max-height:40px;overflow:hidden;transition:max-height .35s ease,opacity .25s,border-width .35s}
+.hdr.sc .tb{max-height:0;opacity:0;border-bottom-width:0}
+.tbi{max-width:1160px;margin:0 auto;padding:0 20px;height:38px;display:flex;align-items:center;gap:22px;flex-wrap:nowrap}
+.tb a{color:inherit;text-decoration:none;display:flex;align-items:center;gap:8px;transition:color .2s;white-space:nowrap;flex:none}
+.tb a:hover{color:#ffb703}
+.tb svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tb svg.f{fill:currentColor;stroke:none}
+.av{display:flex;align-items:center;gap:8px;font-weight:600;white-space:nowrap}
+.av i{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:pu 2s infinite}
+@keyframes pu{0%{box-shadow:0 0 0 0 rgba(34,197,94,.7)}70%,100%{box-shadow:0 0 0 8px rgba(34,197,94,0)}}
+.tb .soc{display:flex;gap:8px;margin-left:auto}
+.tb .soc a{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.12);justify-content:center}
+.tb .soc a:hover{background:#ffb703;color:#160d3a}
+@media(max-width:700px){
+  .tbi{gap:14px;padding:0 14px}
+  .tb .em span{display:none}
+  .tb .em{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.12);justify-content:center}
+  .tb .em svg{width:14px;height:14px}
+}
+@media(max-width:520px){
+  .tb .ph span{display:none}
+  .tb .ph{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.12);justify-content:center}
+}
+@media(max-width:380px){.tbi{gap:10px;padding:0 10px}.tb{font-size:.78rem}.tb .soc{gap:6px}.tb .soc a,.tb .em,.tb .ph{width:26px;height:26px}}
+
+.top{padding:10px 14px}
+.ti{max-width:1160px;margin:0 auto;height:64px;padding:0 10px 0 12px;display:flex;align-items:center;justify-content:space-between;gap:14px;position:relative;z-index:0;border-radius:99px;transition:height .3s}
+.ti::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;background:color-mix(in srgb,var(--bg) 72%,transparent);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border:1px solid var(--ln);box-shadow:0 8px 30px rgba(60,40,140,.1);transition:box-shadow .3s}
+.hdr.sc .ti{height:56px}
+.hdr.sc .ti::before{box-shadow:0 14px 40px rgba(60,40,140,.24)}
+.logo{display:flex;align-items:center;gap:10px;color:var(--tx);text-decoration:none;position:relative;z-index:2;font:700 1.3rem var(--sf)}
+.logo i{width:10px;height:10px;border-radius:50%;background:var(--ac);box-shadow:0 0 12px var(--ac)}
+.mk{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#6d28d9,#1fa7e8);color:#fff;display:grid;place-items:center;font:700 .95rem var(--sf);box-shadow:0 6px 16px rgba(109,40,217,.4);flex:none}
+.lt{display:flex;flex-direction:column;line-height:1.1}
+.lt b{font:700 1.1rem var(--sf)}
+.lt small{font:600 .66rem Inter,sans-serif;color:var(--mut);letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
+.nav{display:flex;gap:2px;position:relative}
+.nav a{position:relative;z-index:1;color:var(--tx);text-decoration:none;font-weight:600;font-size:.92rem;padding:9px 16px;border-radius:99px;transition:color .2s}
+.nav a:hover,.nav a.act{color:var(--ac)}
+.ind{position:absolute;z-index:0;top:50%;height:38px;margin-top:-19px;left:0;width:0;border-radius:99px;background:var(--bl);opacity:0;transition:left .35s cubic-bezier(.3,.8,.3,1),width .35s cubic-bezier(.3,.8,.3,1),opacity .2s}
+.acts{display:flex;align-items:center;gap:8px;position:relative;z-index:2}
+.tg{width:42px;height:42px;border-radius:50%;border:1px solid var(--ln);background:var(--card);color:var(--tx);cursor:pointer;display:grid;place-items:center;font-size:1.05rem;padding:0;transition:transform .3s,background .2s}
+.tg:hover{transform:rotate(25deg);background:var(--bl)}
+.cta{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#6d28d9,#1fa7e8);color:#fff;border-radius:99px;padding:12px 22px;font-weight:700;font-size:.88rem;text-decoration:none;transition:transform .3s,box-shadow .3s}
+.cta::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:sh 3.5s ease-in-out infinite}
+@keyframes sh{0%,60%{left:-60%}100%{left:130%}}
+.cta:hover{transform:translateY(-2px);box-shadow:0 12px 24px -8px #6d28d9}
+.burger{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--ln);background:var(--card);cursor:pointer;position:relative;z-index:2;padding:0}
+.burger i{position:absolute;left:12px;right:12px;height:2px;border-radius:2px;background:var(--tx);transition:transform .3s,opacity .2s,top .3s}
+.burger i:nth-child(1){top:15px}.burger i:nth-child(2){top:20px}.burger i:nth-child(3){top:25px}
+.burger.x i:nth-child(1){top:20px;transform:rotate(45deg)}
+.burger.x i:nth-child(2){opacity:0}
+.burger.x i:nth-child(3){top:20px;transform:rotate(-45deg)}
+@media(max-width:900px){
+  .burger{display:block}.cta{display:none}.ind{display:none}
+  .nav{position:fixed;inset:0;z-index:1;flex-direction:column;justify-content:center;align-items:center;gap:6px;background:color-mix(in srgb,var(--bg) 94%,transparent);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+  .nav.open{opacity:1;visibility:visible}
+  .nav a{font:700 2rem var(--sf);padding:8px 24px;opacity:0;transform:translateY(20px);transition:opacity .4s,transform .4s,color .2s}
+  .nav.open a{opacity:1;transform:none;transition-delay:calc(var(--i) * .06s + .1s),calc(var(--i) * .06s + .1s),0s}
+}
+@media(max-width:480px){.top{padding:8px 10px}.ti{height:58px}.hdr.sc .ti{height:54px}.mk{width:36px;height:36px}.lt small{display:none}.lt b{font-size:1rem}}
+
+/* ===== HERO ===== */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(120deg,#1d1250,#5b3fe0,#1fa7e8,#5b3fe0);background-size:300% 300%;animation:flow 14s ease infinite;text-align:center;padding:80px 20px 70px;border-radius:0 0 40px 40px}
+.hero h1{font-size:clamp(2.5rem,6vw,4.5rem);margin:0 0 14px;font-family:var(--sf);line-height:1.1}
+.hero h1 em{color:var(--ac2);font-style:italic}
+.hero p{opacity:.9;max-width:38em;margin:0 auto;font-size:1.15rem}
+@keyframes flow{50%{background-position:100% 50%}}
+
+/* ===== MAIN ===== */
+.section{max-width:1160px;margin:0 auto;padding:70px 20px}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:2.2rem;margin:0 0 10px}
+.section-title h2 em{color:var(--ac);font-style:italic}
+.section-title p{color:var(--mut);max-width:40em;margin:0 auto}
+
+.about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:center}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr;gap:40px}.about-img{max-width:440px;margin:0 auto;width:100%}}
+
+/* Portrait: cut-out photo on themed backdrop */
+.about-img{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/5;isolation:isolate;background:linear-gradient(150deg,#1d1250 0%,#5b3fe0 55%,#1fa7e8 100%);box-shadow:0 30px 60px rgba(91,63,224,.35)}
+.about-img::before{content:"";position:absolute;inset:0;z-index:0;background:radial-gradient(circle at 72% 22%,rgba(255,183,3,.38),transparent 45%),radial-gradient(circle at 18% 82%,rgba(255,255,255,.2),transparent 42%),radial-gradient(rgba(255,255,255,.15) 1.2px,transparent 1.5px) 0 0/22px 22px}
+.about-img::after{content:"";position:absolute;inset:0;border:4px solid var(--card);border-radius:30px;pointer-events:none;z-index:5}
+.ring{position:absolute;left:50%;top:42%;width:80%;aspect-ratio:1;border:2px dashed rgba(255,255,255,.38);border-radius:50%;transform:translate(-50%,-50%);animation:spin 40s linear infinite;z-index:1}
+.ring.b{width:58%;border:2px solid rgba(255,183,3,.6);animation-direction:reverse;animation-duration:55s}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.about-img img{position:absolute;inset:0;z-index:2;width:100%;height:100%;object-fit:cover;object-position:bottom;filter:drop-shadow(0 18px 22px rgba(0,0,0,.4));transition:transform .25s ease-out}
+.chip{position:absolute;z-index:3;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;border-radius:14px;padding:8px 14px;font-size:.78rem;font-weight:700;animation:bob 5s ease-in-out infinite}
+.chip.c1{left:14px;top:16%}
+.chip.c2{right:14px;bottom:24%;animation-delay:-2.5s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+
+.about-txt h3{font-size:2rem;margin:0 0 20px;line-height:1.2}
+.about-txt h3 em{color:var(--ac)}
+.about-txt p{color:var(--mut);margin-bottom:18px;font-size:1.05rem;line-height:1.7}
+.about-txt p:first-of-type{font-size:1.15rem;color:var(--tx);font-weight:500}
+.about-stats{display:flex;gap:30px;margin-top:30px;padding-top:30px;border-top:1px solid var(--ln)}
+.ab-stat b{display:block;font:700 2rem/1 var(--sf);color:var(--ac);margin-bottom:4px}
+.ab-stat span{font-size:.85rem;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+
+.timeline{position:relative;max-width:800px;margin:0 auto;padding:20px 0}
+.timeline::before{content:"";position:absolute;left:20px;top:0;bottom:0;width:2px;background:var(--ln)}
+.tl-item{position:relative;padding-left:60px;margin-bottom:40px}
+.tl-item:last-child{margin-bottom:0}
+.tl-dot{position:absolute;left:12px;top:0;width:18px;height:18px;border-radius:50%;background:var(--ac);border:4px solid var(--bg);box-shadow:0 0 0 2px var(--ac)}
+.tl-date{font-size:.8rem;font-weight:700;color:var(--ac);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.tl-item h4{margin:0 0 6px;font-size:1.2rem}
+.tl-item p{color:var(--mut);font-size:.95rem;margin:0}
+@media(max-width:600px){.timeline::before{left:16px}.tl-dot{left:8px}.tl-item{padding-left:48px}}
+
+.values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.val-card{background:var(--card);border:1px solid var(--ln);border-radius:20px;padding:28px;transition:transform .35s,box-shadow .35s}
+.val-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(109,40,217,.15)}
+.val-icon{width:46px;height:46px;border-radius:12px;background:var(--bl);color:var(--ac);display:grid;place-items:center;font-size:1.2rem;margin-bottom:16px}
+.val-card h3{font-size:1.2rem;margin:0 0 8px}
+.val-card p{color:var(--mut);font-size:.9rem;margin:0;line-height:1.6}
+
+.fun-sec{background:var(--card);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:70px 20px}
+.fun-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:768px){.fun-grid{grid-template-columns:1fr}}
+.fun-item{text-align:center;padding:24px;border-radius:20px;background:var(--bg);border:1px dashed var(--ln)}
+.fun-item .emoji{font-size:2.5rem;margin-bottom:12px;display:block}
+.fun-item h4{font-size:1.1rem;margin:0 0 8px}
+.fun-item p{color:var(--mut);font-size:.9rem;margin:0}
+
+.foot{text-align:center;color:#fff;background:linear-gradient(120deg,#1d1250,#5b3fe0);border-radius:30px;max-width:1000px;margin:70px auto 60px;padding:60px 20px;width:calc(100% - 40px);position:relative;overflow:hidden}
+.foot::before{content:"";position:absolute;top:-50%;left:-20%;width:60%;aspect-ratio:1;background:radial-gradient(circle,rgba(255,183,3,.2),transparent 70%);pointer-events:none}
+.foot h2{font-size:2.5rem;margin:0 0 12px;font-family:var(--sf)}
+.foot p{opacity:.9;margin:0 0 26px;font-size:1.1rem}
+.btn-cta{display:inline-block;background:var(--ac2);color:#23180a;border-radius:99px;padding:14px 32px;font-weight:700;text-decoration:none;transition:transform .3s,box-shadow .3s}
+.btn-cta:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(0,0,0,.3)}
+
+.ft{background:var(--card);border-top:1px solid var(--ln)}
+.fi{max-width:1160px;margin:0 auto;padding:44px 20px 20px;display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:30px}
+@media(max-width:720px){.fi{grid-template-columns:1fr}}
+.ft a{display:block;color:var(--mut);text-decoration:none;margin:6px 0;transition:color .2s}
+.ft a:hover{color:var(--ac)}
+.ft .logo{display:flex;color:var(--tx)}
+.ft h4{margin:0 0 8px;font:700 1.05rem var(--sf)}
+.ft p{color:var(--mut);margin:.6em 0;max-width:30em}
+.fb{max-width:1160px;margin:0 auto;padding:18px 20px 30px;border-top:1px solid var(--ln);color:var(--mut);font-size:.85rem;text-align:center}
+
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,#6d28d9,#1fa7e8,#ffb703);transform-origin:left;transform:scaleX(0);z-index:100;pointer-events:none}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+/* ===== BACK TO TOP BUTTON ===== */
+.totop {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(135deg, #6d28d9, #1fa7e8);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(109, 40, 217, 0.4);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  z-index: 99;
+}
+.totop svg {
+  width: 20px;
+  height: 20px;
+  stroke: #ffffff;
+  fill: none;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.totop:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(109, 40, 217, 0.6);
+}
+.totop.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<div class="hdr" id="top">
+  <div class="tb"><div class="tbi">
+    <span class="av"><i></i>Open for projects</span>
+    <a class="em" href="mailto:zulqarnainjanjua09@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>zulqarnainjanjua09@gmail.com</span></a>
+    <a class="ph" href="tel:+923095105812" aria-label="Phone"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>+92 309 5105812</span></a>
+    <div class="soc">
+    <a href="https://linkedin.com/in/zulqarnain-janjua" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="f" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+    <a href="https://github.com/zulqarnain-git" target="_blank" rel="noopener" aria-label="GitHub"><svg class="f" viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a>
+    </div>
+  </div></div>
+  <nav class="top" aria-label="Main"><div class="ti">
+    <a class="logo" href="index.html"><span class="mk">ZJ</span><span class="lt"><b>Zulqurnain Janjua</b><small>Developer · Illustrator</small></span></a>
+    <div class="nav" id="nv">
+      <i class="ind"></i>
+      <a href="index.html" style="--i:0">Home</a>
+      <a href="Book-Styles.html" style="--i:1">Book Styles</a>
+      <a href="Categories.html" style="--i:2">Categories</a>
+      <a href="My-Skills.html" style="--i:3">My Skills</a>
+      <a href="About-Me.html" class="act" style="--i:4">About Me</a>
+      <a href="Contact.html" style="--i:5">Contact</a>
+    </div>
+    <div class="acts">
+      <button class="tg" id="tg" aria-label="Toggle theme">☾</button>
+      <a class="cta" href="mailto:zulqarnainjanjua09@gmail.com">Let’s Talk <span aria-hidden="true">→</span></a>
+      <button class="burger" id="bg" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </div></nav>
+</div>
+
+<header class="hero" id="home">
+  <h1>Behind the <em>Canvas</em></h1>
+  <p>I'm Muhammad Zulqurnain Ali — a full-stack developer, illustrator, and problem solver. Learn more about my journey, my passion, and how I bring ideas to life.</p>
+</header>
+
+<section class="section">
+  <div class="about-grid">
+    <div class="about-img rv" id="pf">
+      <span class="ring"></span><span class="ring b"></span>
+      <img src="./Images/Zulqurnain-8K.png" alt="Zulqurnain Janjua" width="800" height="1000">
+      <span class="chip c1">💻 Full-Stack Dev</span>
+      <span class="chip c2">🎨 Illustrator</span>
+    </div>
+    <div class="about-txt rv" style="--d:.1s">
+      <h3>Hi, I'm Zulqurnain. I code <em>and</em> draw.</h3>
+      <p>For over 7 years, I've been living in two worlds: the logical world of full-stack development and the imaginative world of illustration. This unique combination allows me to build complete digital experiences — from the back-end architecture to the final pixel of a beautiful illustration.</p>
+      <p>My journey started in web development, creating complex SaaS platforms and e-commerce sites. But my love for storytelling and art led me to work with Impact Book Publishers, where I've had the privilege to illustrate and design over 13 published children's books.</p>
+      <p>Whether I'm writing Laravel code or sketching a new character, my goal is always the same: to create something that works perfectly and looks stunning.</p>
+      <div class="about-stats">
+        <div class="ab-stat"><b>7+</b><span>Years Exp.</span></div>
+        <div class="ab-stat"><b>13</b><span>Books Illustrated</span></div>
+        <div class="ab-stat"><b>50+</b><span>Happy Clients</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-title rv">
+    <h2>Professional <em>Journey</em></h2>
+    <p>A timeline of my key milestones and experiences.</p>
+  </div>
+  <div class="timeline">
+    <div class="tl-item rv"><div class="tl-dot"></div><div class="tl-date">2023 - Present</div><h4>Freelance Developer &amp; Illustrator</h4><p>Building custom web applications (Laravel/React) and creating character-consistent illustrations for authors and publishers worldwide.</p></div>
+    <div class="tl-item rv" style="--d:.1s"><div class="tl-dot"></div><div class="tl-date">2021 - 2023</div><h4>Lead Illustrator @ Impact Book Publishers</h4><p>Designed and illustrated 13 published children's books. Built the company's website and handled complete digital branding.</p></div>
+    <div class="tl-item rv" style="--d:.2s"><div class="tl-dot"></div><div class="tl-date">2019 - 2021</div><h4>Full-Stack Developer</h4><p>Developed a UK construction SaaS (PMSPRO), a luxury e-commerce platform (LABNOR), and a Canadian security portal (HUAF Solutions).</p></div>
+    <div class="tl-item rv" style="--d:.3s"><div class="tl-dot"></div><div class="tl-date">2017 - 2019</div><h4>Junior Web Developer &amp; Graphic Designer</h4><p>Started my career building responsive websites and designing marketing materials, laying the foundation for my dual career.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-title rv">
+    <h2>What <em>Drives Me</em></h2>
+    <p>The principles I follow in every project I take on.</p>
+  </div>
+  <div class="values-grid">
+    <div class="val-card rv"><div class="val-icon">🎯</div><h3>Detail-Oriented</h3><p>Whether it's a single line of code or a tiny smile on a character's face, every detail matters.</p></div>
+    <div class="val-card rv" style="--d:.1s"><div class="val-icon">🤝</div><h3>Client First</h3><p>Your vision is my priority. I communicate clearly and ensure we're always on the same page.</p></div>
+    <div class="val-card rv" style="--d:.2s"><div class="val-icon">🚀</div><h3>Always Learning</h3><p>From new frameworks to AI tools, I stay updated with the latest tech to give you the best results.</p></div>
+    <div class="val-card rv" style="--d:.3s"><div class="val-icon">💡</div><h3>Creative Problem Solving</h3><p>When challenges arise, I don't just fix them — I find creative solutions that add value.</p></div>
+  </div>
+</section>
+
+<section class="fun-sec">
+  <div class="section-title rv">
+    <h2>Beyond the <em>Screen</em></h2>
+    <p>A little more about the person behind the work.</p>
+  </div>
+  <div class="fun-grid">
+    <div class="fun-item rv"><span class="emoji">☕</span><h4>Coffee-Powered</h4><p>Every great line of code or beautiful sketch starts with a fresh cup of coffee.</p></div>
+    <div class="fun-item rv" style="--d:.1s"><span class="emoji">📚</span><h4>Book Collector</h4><p>I love collecting illustrated books and comic art from around the world for inspiration.</p></div>
+    <div class="fun-item rv" style="--d:.2s"><span class="emoji">🌙</span><h4>Night Owl</h4><p>Most of my best creative work and coding sessions happen late at night when the world is quiet.</p></div>
+  </div>
+</section>
+
+<div class="foot rv">
+  <h2>Let's Create Something Amazing</h2>
+  <p>Whether you need a new website or want to bring a story to life, I'm here to help.</p>
+  <a class="btn-cta" href="mailto:zulqarnainjanjua09@gmail.com">Get in Touch</a>
+</div>
+
+<footer class="ft" id="contact">
+  <div class="fi">
+    <div><a class="logo" href="index.html"><i></i>Zulqurnain</a><p>Full-stack developer, creative designer and illustrator based in Karachi, Pakistan.</p></div>
+    <div><h4>Explore</h4><a href="Book-Styles.html">Book Styles</a><a href="About-Me.html">About Me</a><a href="Contact.html">Contact</a></div>
+    <div><h4>Contact</h4><a href="mailto:zulqarnainjanjua09@gmail.com">zulqarnainjanjua09@gmail.com</a><a href="https://linkedin.com/in/zulqarnain-janjua" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/zulqarnain-git" target="_blank" rel="noopener">GitHub</a></div>
+  </div>
+  <div class="fb">© 2026 Muhammad Zulqurnain Ali · Impact Book Publishers Collaborator</div>
+</footer>
+
+<script>
+(function(){
+  var d = document, w = window, R = d.documentElement;
+  var hd = d.getElementById("top"), nv = d.getElementById("nv"), bg = d.getElementById("bg"), tg = d.getElementById("tg"), ind = nv.querySelector(".ind");
+  var links = [].slice.call(nv.querySelectorAll("a"));
+  var p = d.createElement("div"); p.className = "prog"; d.body.appendChild(p);
+
+  function actLink(){ return nv.querySelector("a.act") || links[0]; }
+  function mv(a){
+    if(!ind) return;
+    if(!a || w.innerWidth <= 900){ ind.style.opacity = 0; return; }
+    ind.style.opacity = 1; ind.style.left = a.offsetLeft + "px"; ind.style.width = a.offsetWidth + "px";
+  }
+  links.forEach(function(a){ a.addEventListener("mouseenter", function(){ mv(a); }); });
+  nv.addEventListener("mouseleave", function(){ mv(actLink()); });
+  w.addEventListener("resize", function(){ mv(actLink()); });
+  w.addEventListener("load", function(){ mv(actLink()); });
+
+  function onScroll(){
+    var y0 = R.scrollTop, max = R.scrollHeight - R.clientHeight;
+    p.style.transform = "scaleX(" + (max > 0 ? y0 / max : 0) + ")";
+    if(y0 > 80) hd.classList.add("sc"); else if(y0 < 10) hd.classList.remove("sc");
+  }
+  w.addEventListener("scroll", onScroll, {passive: true});
+  onScroll(); mv(actLink());
+
+  function menu(o){
+    nv.classList.toggle("open", o); bg.classList.toggle("x", o);
+    bg.setAttribute("aria-expanded", o); R.classList.toggle("lock", o);
+  }
+  bg.onclick = function(){ menu(!nv.classList.contains("open")); };
+  nv.addEventListener("click", function(e){ if(e.target.tagName === "A") menu(false); });
+  d.addEventListener("keydown", function(e){ if(e.key === "Escape") menu(false); });
+  w.addEventListener("resize", function(){ if(w.innerWidth > 900) menu(false); });
+
+  function isDark(){ return R.dataset.theme ? R.dataset.theme === "dark" : w.matchMedia("(prefers-color-scheme:dark)").matches; }
+  function icon(){ tg.textContent = isDark() ? "☀" : "☾"; }
+  try{ var sv = localStorage.getItem("th"); if(sv) R.dataset.theme = sv; }catch(e){}
+  tg.onclick = function(){ var n = isDark() ? "light" : "dark"; R.dataset.theme = n; try{ localStorage.setItem("th", n); }catch(e){} icon(); };
+  icon();
+
+  /* Portrait parallax (desktop) */
+  var pf = d.getElementById("pf"), im = pf && pf.querySelector("img");
+  if(pf && im && w.matchMedia("(hover:hover)").matches){
+    pf.addEventListener("pointermove", function(e){
+      var r = pf.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      im.style.transform = "translate(" + (x * 14) + "px," + (y * 8) + "px) scale(1.03)";
+    });
+    pf.addEventListener("pointerleave", function(){ im.style.transform = ""; });
+  }
+
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  },{threshold:.15});
+  d.querySelectorAll(".rv").forEach(function(el){ io.observe(el); });
+})();
+</script>
+<!-- Back to top button -->
+<button class="totop" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
+<script>
+  // Back to top click & scroll logic
+var toTop = document.getElementById("toTop");
+
+if (toTop) {
+  window.addEventListener("scroll", function() {
+    if (window.scrollY > 400) {
+      toTop.classList.add("show");
+    } else {
+      toTop.classList.remove("show");
+    }
+  }, { passive: true });
+
+  toTop.addEventListener("click", function() {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+}
+</script>
+</body>
+</html>
